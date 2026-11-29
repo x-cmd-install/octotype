@@ -32,7 +32,7 @@ Total: **24,581** lines of code across **41** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.8.0` (2025-11-03)
-- **Last commit**: 2026-11-22
+- **Last commit**: 2026-11-29
 
 ## Popularity
 
@@ -40,18 +40,18 @@ Total: **24,581** lines of code across **41** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 9 · **Merged PRs**: 54 · **Open PRs**: 0 · **Closed issues**: 15 · **Open issues**: 5 · **Commits**: 266
+- **Releases**: 9 · **Merged PRs**: 55 · **Open PRs**: 0 · **Closed issues**: 15 · **Open issues**: 5 · **Commits**: 267
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 4 | 0 | 0 | 0 | 4 |
-| last60d | 2026-09-29 | 0 | 6 | 0 | 0 | 0 | 7 |
-| 90d | 2026-08-30 | 0 | 6 | 0 | 0 | 0 | 7 |
-| last180d | 2026-06-01 | 0 | 13 | 0 | 0 | 0 | 13 |
-| 360d | 2025-12-03 | 0 | 36 | 0 | 0 | 0 | 36 |
-| last720d | 2024-12-08 | 9 | 54 | 0 | 15 | 5 | 266 |
+| 30d | 2026-10-30 | 0 | 5 | 0 | 0 | 0 | 4 |
+| last60d | 2026-09-30 | 0 | 7 | 0 | 0 | 0 | 8 |
+| 90d | 2026-08-31 | 0 | 7 | 0 | 0 | 0 | 8 |
+| last180d | 2026-06-02 | 0 | 14 | 0 | 0 | 0 | 13 |
+| 360d | 2025-12-04 | 0 | 37 | 0 | 0 | 0 | 36 |
+| last720d | 2024-12-09 | 9 | 55 | 0 | 15 | 5 | 267 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for octotype lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:50:21Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:53:51Z._
