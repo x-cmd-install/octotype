@@ -36,7 +36,7 @@ Total: **24,581** lines of code across **41** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 107 · **Forks**: 2 · **Open issues**: 20 · **Contributors**: 2
+- **Stars**: 108 · **Forks**: 2 · **Open issues**: 20 · **Contributors**: 2
 
 ## Totals (cumulative)
 
@@ -46,12 +46,12 @@ Total: **24,581** lines of code across **41** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 4 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-05 | 0 | 7 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-05 | 0 | 7 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-07 | 0 | 13 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-09 | 0 | 36 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-14 | 9 | 55 | 0 | 15 | 5 | 267 |
+| 30d | 2026-11-05 | 0 | 4 | 0 | 0 | 0 | 4 |
+| last60d | 2026-10-06 | 0 | 7 | 0 | 0 | 0 | 8 |
+| 90d | 2026-09-06 | 0 | 7 | 0 | 0 | 0 | 8 |
+| last180d | 2026-06-08 | 0 | 13 | 0 | 0 | 0 | 13 |
+| 360d | 2025-12-10 | 0 | 36 | 0 | 0 | 0 | 36 |
+| last720d | 2024-12-15 | 9 | 55 | 0 | 15 | 5 | 267 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for octotype lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:57:53Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:45:10Z._
